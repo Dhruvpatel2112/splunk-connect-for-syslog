@@ -59,4 +59,4 @@ pre-commit install
 
 ## References
 
-* Syslog-ng Documentation provided by Axoflow [Docs](https://axoflow.com/docs/axosyslog-core/)
+* Syslog-ng Documentation provided by Axoflow [Docs](https://axoflow.com/docs/axosyslog/)
